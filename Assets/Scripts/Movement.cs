@@ -55,6 +55,7 @@ public class Movement : MonoBehaviour
 
     public void SetDirection (Vector2 direction, bool forced = false)
     {
+        Debug.Log(nextDirection + " " + direction + " " + this.name);
         if(!Occupied(direction) || forced)
         {
             this.direction = direction;

@@ -18,7 +18,7 @@ public class Ghost : MonoBehaviour
     private void Awake()
     {
         points = 200;
-        movement = GetComponent<Movement>();
+        //movement = GetComponent<Movement>();
         home = GetComponent<GhostAtHomeBehavior>();
         scared = GetComponent<ScaredGhostBehavior>();
         scatter = GetComponent<ScatteredGhostBehavior>();
@@ -33,7 +33,7 @@ public class Ghost : MonoBehaviour
     public void ResetState()
     {
         this.gameObject.SetActive(true);
-        movement.ResetState();
+        //movement.ResetState();
 
         scared.Disable();
         chase.Disable();
